@@ -59,6 +59,10 @@ Open in browser:
 
 http://127.0.0.1:8000/
 
+
+## Output
+![App Home Page](images/pics.png)
+
 📂 Project Structure
 employee-management/
 │-- employee/        # Main app  
